@@ -1,29 +1,40 @@
 # Fork Diary
 
-**Small software fixes you can reproduce.** A public notebook by [Ben](https://github.com/BenIskander).
+A field journal by [Ben Iskander](https://github.com/BenIskander) for developers who maintain business software and the tools behind it.
 
-Start with the symptom you see in your own code. Each write-up explains why it happens, gives you a test that exposes it, and links to the change in a working fork.
-
-### Try a two-minute example
-
-[**Why does my app retry when I set retries to zero?**](EXAMPLE.md)  
-JavaScript · Default values · Beginner
-
-Run the [four checks](examples/retries.cjs) with Node.js. This standalone example illustrates the format and is excluded from the fork count.
+Why does a job retry after you turn retries off? How can a checker miss two identical error codes? Each note starts with behavior someone can observe, follows the data to the mistake and ends with a test worth keeping.
 
 ## Journal
 
+| Start with the symptom | What to look for | Evidence |
+| --- | --- | --- |
+| [A setting of zero turns into three retries](EXAMPLE.md) | A default replaces a valid value. | [Four executable cases](examples/retries.cjs) |
+| [A checker overlooks a duplicate code](https://github.com/BenIskander/engineering-lab/tree/main/2026-12-15-codepact) | The parser omits a record before validation. | [Patch and regression test](https://github.com/BenIskander/codepact-core/commit/d511bb9af3d44a8bf497769840c49da1b1385dc5) |
+
+The first note is a teaching example. The second is a companion reading from Engineering Lab. Both are separate from the [numbered fork entries](entries/README.md).
+
 <!-- journal:start -->
-No verified fork entries yet. The first reproducible project fix will appear here.
 <!-- journal:end -->
 
-[Browse by date, language, framework, category or difficulty](entries/README.md)
+## Try a case
+
+With a current Node.js installation, download this repository and run the example from its root. It uses the built-in assertion library and needs no packages or network access.
+
+```sh
+node examples/retries.cjs
+```
+
+The original expression passes three of four checks. The correction passes all four. The example compares configuration values without sending requests or modifying a live service.
 
 ## How fixes are checked
 
-1. **Confirm the behavior.** Identify the documented expectation and pin the original project revision. Check for an existing fix or discussion.
-2. **Reproduce the symptom.** Run a small test against the original code and record the failure.
-3. **Change one thing.** Apply a focused patch, repeat the same test, and check the surrounding behavior for regressions.
-4. **Show the evidence.** Link both revisions, document the commands and actual results, and explain when the advice applies.
+1. Pin the original revision. Read the project's expected behavior and look for existing fixes.
+2. Reproduce the symptom with a focused test. Follow the input through parsing, defaults and validation.
+3. Make one change, run the same test again and check neighboring behavior.
+4. Link the exact commit, give the commands and report the scope of review. Name the cases that still need testing.
 
-Codex assists with discovery, testing, and writing. Entries may publish automatically after verification. Each entry states the review status and identifies the original project and license. A change in a personal fork carries no implied upstream endorsement.
+Each numbered entry is a Markdown file linked from the journal and the [searchable index](entries/README.md). The next addition will pair a verified fork change with a small regression test readers can reuse.
+
+## Credits and limitations
+
+AI assists with research, code, tests and writing. Verified entries may publish automatically. Each entry identifies the source project, license and review status. A personal fork is independent of the upstream project's release process. Original examples have no blanket reuse license. [Suggest a topic](https://github.com/BenIskander/fork-diary/issues) using a short, nonconfidential example.
