@@ -1,6 +1,6 @@
 # Fork Diary
 
-**Small software fixes you can reproduce.** A public notebook by [Ben](https://github.com/HabibSheeblaawy).
+**Small software fixes you can reproduce.** A public notebook by [Ben](https://github.com/BenIskander).
 
 Start with the symptom you see in your own code. Each write-up explains why it happens, gives you a test that exposes it, and links to the change in a working fork.
 
