@@ -7,6 +7,7 @@ Use your browser's Find command to search for a symptom, language or framework. 
 <!-- index:start -->
 | Date | Symptom and correction | Language | Framework | Category | Difficulty |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 | [001 · Does a decimal reading exactly at the tolerance pass?](001-decimal-close-to.md) | JavaScript | decimal.js | API enhancement | Intermediate |
 <!-- index:end -->
 
 ## Further reading

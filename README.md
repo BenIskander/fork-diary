@@ -14,6 +14,7 @@ Why does a job retry after you turn retries off? How can a checker miss two iden
 The first note is a teaching example. The second is a companion reading from Engineering Lab. Both are separate from the [numbered fork entries](entries/README.md).
 
 <!-- journal:start -->
+**2026-12-16 · 001** · [Does a decimal reading exactly at the tolerance pass?](entries/001-decimal-close-to.md) Learn how an inclusive comparison handles rounding in decimal.js.
 <!-- journal:end -->
 
 ## Try a case
