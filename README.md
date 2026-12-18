@@ -15,6 +15,8 @@ The first note is a teaching example. The second is a companion reading from Eng
 
 <!-- journal:start -->
 **2026-12-16 · 001** · [Does a decimal reading exactly at the tolerance pass?](entries/001-decimal-close-to.md) Learn how an inclusive comparison handles rounding in decimal.js.
+
+**2026-12-18 · 002** · [Why does a CSV import skip the row after a preview?](entries/002-csv-preview-cursor.md) Check which row Papa Parse leaves for the next read.
 <!-- journal:end -->
 
 ## Try a case

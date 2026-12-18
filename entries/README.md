@@ -8,6 +8,7 @@ Use your browser's Find command to search for a symptom, language or framework. 
 | Date | Symptom and correction | Language | Framework | Category | Difficulty |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-16 | [001 · Does a decimal reading exactly at the tolerance pass?](001-decimal-close-to.md) | JavaScript | decimal.js | API enhancement | Intermediate |
+| 2026-12-18 | [002 · Why does a CSV import skip the row after a preview?](002-csv-preview-cursor.md) | JavaScript | Papa Parse | CSV import | Intermediate |
 <!-- index:end -->
 
 ## Further reading
