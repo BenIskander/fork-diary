@@ -2,16 +2,11 @@
 
 A field journal by [Ben Iskander](https://github.com/BenIskander) for developers who maintain business software and the tools behind it.
 
-Why does a job retry after you turn retries off? How can a checker miss two identical error codes? Each note starts with behavior someone can observe, follows the data to the mistake and ends with a test worth keeping.
+Why does a CSV import skip a row after a preview? How can a 7 p.m. shift turn into a 7 a.m. start? Each note follows a symptom back to the code and ends with a test worth keeping.
 
 ## Journal
 
-| Start with the symptom | What to look for | Evidence |
-| --- | --- | --- |
-| [A setting of zero turns into three retries](EXAMPLE.md) | A default replaces a valid value. | [Four executable cases](examples/retries.cjs) |
-| [A checker overlooks a duplicate code](https://github.com/BenIskander/engineering-lab/tree/main/2026-12-15-codepact) | The parser omits a record before validation. | [Patch and regression test](https://github.com/BenIskander/codepact-core/commit/d511bb9af3d44a8bf497769840c49da1b1385dc5) |
-
-The first note is a teaching example. The second is a companion reading from Engineering Lab. Both are separate from the [numbered fork entries](entries/README.md).
+Browse the [numbered entries by language, library and topic](entries/README.md). Each entry links the original source, the change in my fork and its regression tests.
 
 <!-- journal:start -->
 **2026-12-16 · 001** · [Does a decimal reading exactly at the tolerance pass?](entries/001-decimal-close-to.md) Learn how an inclusive comparison handles rounding in decimal.js.
@@ -22,6 +17,15 @@ The first note is a teaching example. The second is a companion reading from Eng
 
 **2026-12-20 · 004** · [Why does 7 p.m. come back as 7 a.m. in Egyptian Arabic?](entries/004-egyptian-evening-hours.md) Follow the evening label from a date-fns schedule export back to the clock.
 <!-- journal:end -->
+
+## Further reading
+
+| Start with the symptom | What to look for | Evidence |
+| --- | --- | --- |
+| [A setting of zero turns into three retries](EXAMPLE.md) | A default replaces a valid value. | [Four executable cases](examples/retries.cjs) |
+| [A checker overlooks a duplicate code](https://github.com/BenIskander/engineering-lab/tree/main/2026-12-15-codepact) | The parser omits a record before validation. | [Patch and regression test](https://github.com/BenIskander/codepact-core/commit/d511bb9af3d44a8bf497769840c49da1b1385dc5) |
+
+The retry example runs on its own. The parser study comes from Engineering Lab.
 
 ## Try a case
 
@@ -40,7 +44,7 @@ The original expression passes three of four checks. The correction passes all f
 3. Make one change, run the same test again and check neighboring behavior.
 4. Link the exact commit, give the commands and report the scope of review. Name the cases that still need testing.
 
-Each numbered entry is a Markdown file linked from the journal and the [searchable index](entries/README.md). The next addition will pair a verified fork change with a small regression test readers can reuse.
+To reproduce a result, use the exact revisions linked in the entry. A fork’s default branch can differ from the branch that contains the change.
 
 ## Credits and limitations
 
