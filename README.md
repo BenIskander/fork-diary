@@ -16,6 +16,8 @@ Browse the [numbered entries by language, library and topic](entries/README.md).
 **2026-12-19 · 003** · [Why does the average of two positive rates come back as zero?](entries/003-harmonic-mean-overflow.md) See how a reciprocal sum can overflow in Simple Statistics.
 
 **2026-12-20 · 004** · [Why does 7 p.m. come back as 7 a.m. in Egyptian Arabic?](entries/004-egyptian-evening-hours.md) Follow the evening label from a date-fns schedule export back to the clock.
+
+**2026-12-21 · 005** · [Why does a tiny negative number print as -0?](entries/005-tiny-negatives.md) See how Ramda can lose a nonzero value when formatting a number.
 <!-- journal:end -->
 
 ## Further reading
