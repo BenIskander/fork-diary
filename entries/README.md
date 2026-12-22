@@ -12,6 +12,7 @@ Use your browser's Find command to search for a symptom, language or framework. 
 | 2026-12-19 | [003 · Why does the average of two positive rates come back as zero?](003-harmonic-mean-overflow.md) | JavaScript | Simple Statistics | Numerical accuracy | Intermediate |
 | 2026-12-20 | [004 · Why does 7 p.m. come back as 7 a.m. in Egyptian Arabic?](004-egyptian-evening-hours.md) | TypeScript | date-fns | Localized time parsing | Intermediate |
 | 2026-12-21 | [005 · Why does a tiny negative number print as -0?](005-tiny-negatives.md) | JavaScript | Ramda | Number formatting | Beginner |
+| 2026-12-22 | [006 · Why does Turf say a point with ID 0 has no ID?](006-zero-feature-id.md) | TypeScript | @turf/helpers | GeoJSON validation | Beginner |
 <!-- index:end -->
 
 ## Further reading

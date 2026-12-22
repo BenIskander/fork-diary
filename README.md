@@ -18,6 +18,8 @@ Browse the [numbered entries by language, library and topic](entries/README.md).
 **2026-12-20 · 004** · [Why does 7 p.m. come back as 7 a.m. in Egyptian Arabic?](entries/004-egyptian-evening-hours.md) Follow the evening label from a date-fns schedule export back to the clock.
 
 **2026-12-21 · 005** · [Why does a tiny negative number print as -0?](entries/005-tiny-negatives.md) See how Ramda can lose a nonzero value when formatting a number.
+
+**2026-12-22 · 006** · [Why does Turf say a point with ID 0 has no ID?](entries/006-zero-feature-id.md) Trace a survey marker from point creation to validation.
 <!-- journal:end -->
 
 ## Further reading
