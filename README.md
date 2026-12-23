@@ -20,6 +20,8 @@ Browse the [numbered entries by language, library and topic](entries/README.md).
 **2026-12-21 · 005** · [Why does a tiny negative number print as -0?](entries/005-tiny-negatives.md) See how Ramda can lose a nonzero value when formatting a number.
 
 **2026-12-22 · 006** · [Why does Turf say a point with ID 0 has no ID?](entries/006-zero-feature-id.md) Trace a survey marker from point creation to validation.
+
+**2026-12-23 · 007** · [Why does a point disappear from a map filter near 180°?](entries/007-longitude-wrap.md) Follow a Leaflet marker through longitude wrapping and a bounds check.
 <!-- journal:end -->
 
 ## Further reading

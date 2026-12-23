@@ -13,6 +13,7 @@ Use your browser's Find command to search for a symptom, language or framework. 
 | 2026-12-20 | [004 · Why does 7 p.m. come back as 7 a.m. in Egyptian Arabic?](004-egyptian-evening-hours.md) | TypeScript | date-fns | Localized time parsing | Intermediate |
 | 2026-12-21 | [005 · Why does a tiny negative number print as -0?](005-tiny-negatives.md) | JavaScript | Ramda | Number formatting | Beginner |
 | 2026-12-22 | [006 · Why does Turf say a point with ID 0 has no ID?](006-zero-feature-id.md) | TypeScript | @turf/helpers | GeoJSON validation | Beginner |
+| 2026-12-23 | [007 · Why does a point disappear from a map filter near 180°?](007-longitude-wrap.md) | JavaScript | Leaflet | Coordinate accuracy | Beginner |
 <!-- index:end -->
 
 ## Further reading
