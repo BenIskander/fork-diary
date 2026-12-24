@@ -22,6 +22,8 @@ Browse the [numbered entries by language, library and topic](entries/README.md).
 **2026-12-22 · 006** · [Why does Turf say a point with ID 0 has no ID?](entries/006-zero-feature-id.md) Trace a survey marker from point creation to validation.
 
 **2026-12-23 · 007** · [Why does a point disappear from a map filter near 180°?](entries/007-longitude-wrap.md) Follow a Leaflet marker through longitude wrapping and a bounds check.
+
+**2026-12-24 · 008** · [Why does an empty rectangle still overlap a floor plan?](entries/008-empty-box-overlap.md) See when a margin leaves a line and when it leaves no points in Three.js.
 <!-- journal:end -->
 
 ## Further reading
