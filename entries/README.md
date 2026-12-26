@@ -16,6 +16,7 @@ Use your browser's Find command to search for a symptom, language or framework. 
 | 2026-12-23 | [007 · Why does a point disappear from a map filter near 180°?](007-longitude-wrap.md) | JavaScript | Leaflet | Coordinate accuracy | Beginner |
 | 2026-12-24 | [008 · Why does an empty rectangle still overlap a floor plan?](008-empty-box-overlap.md) | JavaScript | Three.js | 2D geometry | Beginner |
 | 2026-12-25 | [009 · Why does a blank CSV cell contain JavaScript?](009-missing-csv-field.md) | JavaScript | d3-dsv | CSV export | Beginner |
+| 2026-12-26 | [010 · Why does a route end with an earlier reading?](010-line-endpoint.md) | JavaScript | OpenLayers | Route interpolation | Beginner |
 <!-- index:end -->
 
 ## Further reading
