@@ -28,6 +28,8 @@ Browse the [numbered entries by language, library and topic](entries/README.md).
 **2026-12-25 · 009** · [Why does a blank CSV cell contain JavaScript?](entries/009-missing-csv-field.md) See how D3 fills a missing builder name with function text.
 
 **2026-12-26 · 010** · [Why does a route end with an earlier reading?](entries/010-line-endpoint.md) See how OpenLayers can lose the final time when a crew stops moving.
+
+**2026-12-27 · 011** · [Why does a missing reading change from two dots to one?](entries/011-missing-labels.md) See how d3-format treats punctuation in a missing-value label as a decimal point.
 <!-- journal:end -->
 
 ## Further reading
