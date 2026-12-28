@@ -18,6 +18,7 @@ Use your browser's Find command to search for a symptom, language or framework. 
 | 2026-12-25 | [009 · Why does a blank CSV cell contain JavaScript?](009-missing-csv-field.md) | JavaScript | d3-dsv | CSV export | Beginner |
 | 2026-12-26 | [010 · Why does a route end with an earlier reading?](010-line-endpoint.md) | JavaScript | OpenLayers | Route interpolation | Beginner |
 | 2026-12-27 | [011 · Why does a missing reading change from two dots to one?](011-missing-labels.md) | JavaScript | d3-format | Number formatting | Beginner |
+| 2026-12-28 | [012 · Why does a column with two readings come back empty?](012-blank-column-key.md) | JavaScript | chroma.js | Data analysis | Beginner |
 <!-- index:end -->
 
 ## Further reading
