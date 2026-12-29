@@ -32,6 +32,8 @@ Browse the [numbered entries by language, library and topic](entries/README.md).
 **2026-12-27 · 011** · [Why does a missing reading change from two dots to one?](entries/011-missing-labels.md) See how d3-format treats punctuation in a missing-value label as a decimal point.
 
 **2026-12-28 · 012** · [Why does a column with two readings come back empty?](entries/012-blank-column-key.md) See why chroma.js skips every room when the column header is blank.
+
+**2026-12-29 · 013** · [Why do two valid map corners produce NaN?](entries/013-object-corners.md) Follow two MapLibre corners through a conversion meant for one point.
 <!-- journal:end -->
 
 ## Further reading
