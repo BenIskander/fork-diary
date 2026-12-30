@@ -40,6 +40,8 @@ Browse the [numbered entries by language, library and topic](entries/README.md).
 **2026-12-29 · 015** · [Why does a quoted item name split into two CSV fields?](entries/015-spaces-before-quotes.md) Follow a supplier’s description through Papa Parse with an optional rule for spaces.
 
 **2026-12-30 · 016** · [Why do two crossings disappear when a polygon closes?](entries/016-repeated-vertices.md) See why Fabric.js discards both points when a drawing repeats its first corner.
+
+**2026-12-30 · 017** · [Why do activities that never overlap still collide on a construction schedule?](entries/017-compact-gantt.md) See how Mermaid can fit short activities and their full descriptions on a compact Gantt chart.
 <!-- journal:end -->
 
 ## Further reading

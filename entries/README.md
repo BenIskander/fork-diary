@@ -23,6 +23,7 @@ Use your browser's Find command to search for a symptom, language or framework. 
 | 2026-12-29 | [014 · Why does ExcelJS lose the last row when two rows remain?](014-last-row-after-splice.md) | JavaScript | ExcelJS | Worksheet editing | Beginner |
 | 2026-12-29 | [015 · Why does a quoted item name split into two CSV fields?](015-spaces-before-quotes.md) | JavaScript | Papa Parse | CSV compatibility | Intermediate |
 | 2026-12-30 | [016 · Why do two crossings disappear when a polygon closes?](016-repeated-vertices.md) | TypeScript | Fabric.js | Line and polygon intersection | Beginner |
+| 2026-12-30 | [017 · Why do activities that never overlap still collide on a construction schedule?](017-compact-gantt.md) | TypeScript | Mermaid v13 | Gantt layout | Advanced |
 <!-- index:end -->
 
 ## Further reading

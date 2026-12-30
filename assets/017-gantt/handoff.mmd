@@ -1,0 +1,15 @@
+---
+config:
+  gantt:
+    displayMode: compact
+    useWidth: 1200
+---
+gantt
+    dateFormat YYYY-MM-DD
+    todayMarker off
+    section Plan
+    Window :w, 2014-01-01, 100d
+    section Site
+    Survey :a, 2014-01-10, 1d
+    Review :b, 2014-01-16, 1d
+    Pour :c, after b, 10d

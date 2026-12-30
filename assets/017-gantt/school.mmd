@@ -1,0 +1,76 @@
+---
+config:
+  theme: base
+  themeVariables:
+    fontFamily: Arial, sans-serif
+    textColor: '#173148'
+    titleColor: '#152e44'
+    gridColor: '#b6c6d1'
+    sectionBkgColor: '#b6d9e4'
+    altSectionBkgColor: '#f8fafc'
+    taskBkgColor: '#226675'
+    taskBorderColor: '#155260'
+    taskTextColor: '#ffffff'
+    taskTextOutsideColor: '#102d42'
+    critBkgColor: '#cd5b27'
+    critBorderColor: '#a24319'
+    critTextColor: '#ffffff'
+  gantt:
+    displayMode: compact
+    leftPadding: 195
+    rightPadding: 55
+    barHeight: 25
+    barGap: 7
+    topPadding: 60
+    titleTopMargin: 30
+    fontSize: 14
+    sectionFontSize: 12
+    numberSectionStyles: 2
+---
+gantt
+    title Alder Strand Public School  /  California modernization  /  Summer 2027
+    dateFormat YYYY-MM-DD
+    axisFormat %b %d
+    tickInterval 1week
+    weekday monday
+    todayMarker off
+
+    section SITE PREPARATION
+    Mobilization                          :mob, 2027-06-07, 2d
+    Temporary fencing                     :fence, 2027-06-07, 1d
+    Utility locating                      :locate, after fence, 1d
+    Survey and layout                     :layout, after locate, 1d
+    Selective demolition                  :demo, after mob, 4d
+    Asphalt sawcutting                    :saw, after layout, 1d
+
+    section UNDERGROUND UTILITIES
+    Storm drain excavation                :storm, after saw demo, 3d
+    Underground plumbing installation     :pipe, after storm, 4d
+    Electrical conduit installation       :power, after storm, 3d
+    Underground utility inspection        :milestone, crit, check, after pipe power, 0d
+    Bedding and backfill                  :fill, after check, 2d
+    Compaction testing                    :test, after fill, 1d
+
+    section CONCRETE
+    Subgrade preparation                  :grade, after test, 2d
+    Formwork installation                 :form, after grade, 3d
+    Reinforcing steel installation        :steel, after form, 2d
+    Pre-pour inspection                   :inspect, after steel, 1d
+    Concrete placement                    :pour, after inspect, 1d
+    Concrete curing                       :cure, after pour, 7d
+    Form removal                          :strip, after cure, 1d
+
+    section BUILDING CONSTRUCTION
+    Structural framing                    :frame, after strip, 10d
+    Roofing                               :roof, after frame, 6d
+    Mechanical rough-in                   :mech, after frame, 7d
+    Electrical rough-in                   :wire, after frame, 6d
+    Plumbing rough-in                     :plumb, after frame, 5d
+    Above-ceiling inspection              :inspect2, after roof mech wire plumb, 1d
+
+    section PROJECT CLOSEOUT
+    Punch list                            :punch, after inspect2, 4d
+    Final inspections                     :final, after punch, 2d
+    Commissioning                         :cx, after inspect2, 6d
+    Substantial completion                :milestone, crit, sc, after final cx, 0d
+    Owner turnover                        :milestone, crit, keys, after sc, 0d
