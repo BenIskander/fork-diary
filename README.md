@@ -34,6 +34,10 @@ Browse the [numbered entries by language, library and topic](entries/README.md).
 **2026-12-28 · 012** · [Why does a column with two readings come back empty?](entries/012-blank-column-key.md) See why chroma.js skips every room when the column header is blank.
 
 **2026-12-29 · 013** · [Why do two valid map corners produce NaN?](entries/013-object-corners.md) Follow two MapLibre corners through a conversion meant for one point.
+
+**2026-12-29 · 014** · [Why does ExcelJS lose the last row when two rows remain?](entries/014-last-row-after-splice.md) Check which delivery row ExcelJS finds after a deletion.
+
+**2026-12-29 · 015** · [Why does a quoted item name split into two CSV fields?](entries/015-spaces-before-quotes.md) Follow a supplier’s description through Papa Parse with an optional rule for spaces.
 <!-- journal:end -->
 
 ## Further reading

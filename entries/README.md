@@ -20,6 +20,8 @@ Use your browser's Find command to search for a symptom, language or framework. 
 | 2026-12-27 | [011 · Why does a missing reading change from two dots to one?](011-missing-labels.md) | JavaScript | d3-format | Number formatting | Beginner |
 | 2026-12-28 | [012 · Why does a column with two readings come back empty?](012-blank-column-key.md) | JavaScript | chroma.js | Data analysis | Beginner |
 | 2026-12-29 | [013 · Why do two valid map corners produce NaN?](013-object-corners.md) | TypeScript | MapLibre GL JS | Coordinate conversion | Beginner |
+| 2026-12-29 | [014 · Why does ExcelJS lose the last row when two rows remain?](014-last-row-after-splice.md) | JavaScript | ExcelJS | Worksheet editing | Beginner |
+| 2026-12-29 | [015 · Why does a quoted item name split into two CSV fields?](015-spaces-before-quotes.md) | JavaScript | Papa Parse | CSV compatibility | Intermediate |
 <!-- index:end -->
 
 ## Further reading
