@@ -42,6 +42,8 @@ Browse the [numbered entries by language, library and topic](entries/README.md).
 **2026-12-30 · 016** · [Why do two crossings disappear when a polygon closes?](entries/016-repeated-vertices.md) See why Fabric.js discards both points when a drawing repeats its first corner.
 
 **2026-12-30 · 017** · [Why do activities that never overlap still collide on a construction schedule?](entries/017-compact-gantt.md) See how Mermaid can fit short activities and their full descriptions on a compact Gantt chart.
+
+**2026-12-31 · 018** · [Why does −150,000 round to almost −200,000?](entries/018-negative-precision.md) Trace a credit into the wrong reporting group and test both sides of the tie in es-toolkit.
 <!-- journal:end -->
 
 ## Further reading
