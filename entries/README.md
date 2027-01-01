@@ -25,6 +25,7 @@ Use your browser's Find command to search for a symptom, language or framework. 
 | 2026-12-30 | [016 · Why do two crossings disappear when a polygon closes?](016-repeated-vertices.md) | TypeScript | Fabric.js | Line and polygon intersection | Beginner |
 | 2026-12-30 | [017 · Why do activities that never overlap still collide on a construction schedule?](017-compact-gantt.md) | TypeScript | Mermaid v13 | Gantt layout | Advanced |
 | 2026-12-31 | [018 · Why does −150,000 round to almost −200,000?](018-negative-precision.md) | TypeScript | es-toolkit | Numerical accuracy | Intermediate |
+| 2027-01-01 | [019 · Why does an invisible circle still register a hit?](019-invisible-circle.md) | TypeScript | PixiJS | Hit testing | Beginner |
 <!-- index:end -->
 
 ## Further reading
