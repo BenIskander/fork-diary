@@ -26,6 +26,7 @@ Use your browser's Find command to search for a symptom, language or framework. 
 | 2026-12-30 | [017 · Why do activities that never overlap still collide on a construction schedule?](017-compact-gantt.md) | TypeScript | Mermaid v13 | Gantt layout | Advanced |
 | 2026-12-31 | [018 · Why does −150,000 round to almost −200,000?](018-negative-precision.md) | TypeScript | es-toolkit | Numerical accuracy | Intermediate |
 | 2027-01-01 | [019 · Why does an invisible circle still register a hit?](019-invisible-circle.md) | TypeScript | PixiJS | Hit testing | Beginner |
+| 2027-01-02 | [020 · Why does a batch of 100s rank below a batch of 10s?](020-geometric-mean.md) | JavaScript | Plotly.js | Numerical accuracy | Intermediate |
 <!-- index:end -->
 
 ## Further reading

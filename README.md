@@ -46,6 +46,8 @@ Browse the [numbered entries by language, library and topic](entries/README.md).
 **2026-12-31 · 018** · [Why does −150,000 round to almost −200,000?](entries/018-negative-precision.md) Trace a credit into the wrong reporting group and test both sides of the tie in es-toolkit.
 
 **2027-01-01 · 019** · [Why does an invisible circle still register a hit?](entries/019-invisible-circle.md) See how a thick PixiJS outline can make a marker with a negative radius selectable.
+
+**2027-01-02 · 020** · [Why does a batch of 100s rank below a batch of 10s?](entries/020-geometric-mean.md) Follow a Plotly.js ranking back to the reading that restarts the calculation.
 <!-- journal:end -->
 
 ## Further reading
